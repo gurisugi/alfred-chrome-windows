@@ -109,13 +109,6 @@
 	<string>List Google Chrome windows by their (custom) window names and focus the selected one. Works best with Chrome's "Name window..." feature.</string>
 	<key>uidata</key>
 	<dict>
-		<key>33CBE484-64D0-4D81-B8A8-106E860413E5</key>
-		<dict>
-			<key>xpos</key>
-			<integer>50</integer>
-			<key>ypos</key>
-			<integer>50</integer>
-		</dict>
 		<key>17A7674C-C610-4FA8-B8DD-CB1BEAA10316</key>
 		<dict>
 			<key>xpos</key>
@@ -123,7 +116,16 @@
 			<key>ypos</key>
 			<integer>50</integer>
 		</dict>
+		<key>33CBE484-64D0-4D81-B8A8-106E860413E5</key>
+		<dict>
+			<key>xpos</key>
+			<integer>50</integer>
+			<key>ypos</key>
+			<integer>50</integer>
+		</dict>
 	</dict>
+	<key>version</key>
+	<string>1.0.2</string>
 	<key>webaddress</key>
 	<string></string>
 </dict>
